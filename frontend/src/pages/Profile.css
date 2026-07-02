@@ -1,0 +1,368 @@
+.profile-container {
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.profile-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 920px;
+    overflow: hidden;
+}
+
+[data-theme='dark'] .profile-card {
+    background: #2d2d2d;
+    color: white;
+}
+
+.profile-header {
+    background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+    padding: 2rem;
+    text-align: center;
+    color: white;
+}
+
+.profile-avatar-large {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: white;
+    margin: 0 auto 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid rgba(255, 255, 255, 0.3);
+    overflow: hidden;
+    font-size: 3rem;
+}
+
+.profile-avatar-large img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.profile-email {
+    margin: 0.5rem 0 0;
+    opacity: 0.9;
+    font-size: 0.9rem;
+}
+
+.profile-details {
+    padding: 1.5rem;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+[data-theme='dark'] .detail-item {
+    border-bottom-color: #444;
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+}
+
+.detail-item label {
+    color: #666;
+    font-weight: 500;
+}
+
+[data-theme='dark'] .detail-item label {
+    color: #aaa;
+}
+
+.detail-item span {
+    font-weight: 600;
+    color: #333;
+}
+
+[data-theme='dark'] .detail-item span {
+    color: #fff;
+}
+
+.profile-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    color: #666;
+}
+
+.profile-location {
+    border-top: 1px solid #eee;
+    padding: 1.5rem;
+}
+
+[data-theme='dark'] .profile-location {
+    border-top-color: #444;
+}
+
+.location-header {
+    align-items: flex-start;
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.location-header h2 {
+    color: #222;
+    font-size: 1.15rem;
+    line-height: 1.3;
+    margin: 0;
+}
+
+[data-theme='dark'] .location-header h2 {
+    color: #fff;
+}
+
+.location-header p {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    margin: 0.35rem 0 0;
+    max-width: 560px;
+}
+
+[data-theme='dark'] .location-header p {
+    color: #bbb;
+}
+
+.location-action,
+.location-save {
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    flex: 0 0 auto;
+    font-weight: 700;
+    min-height: 40px;
+    padding: 0.65rem 1rem;
+}
+
+.location-action {
+    background: #e8f5e9;
+    color: #1b5e20;
+}
+
+.location-action.is-active {
+    background: #1b5e20;
+    color: white;
+}
+
+.location-save {
+    background: #2e7d32;
+    color: white;
+}
+
+.location-save:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+.location-search {
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: minmax(0, 1fr) auto;
+    margin-bottom: 1rem;
+}
+
+.location-search input {
+    background: #fff;
+    border: 1px solid #cfd8dc;
+    border-radius: 6px;
+    color: #222;
+    font: inherit;
+    min-height: 40px;
+    min-width: 0;
+    padding: 0.65rem 0.8rem;
+}
+
+[data-theme='dark'] .location-search input {
+    background: #252525;
+    border-color: #444;
+    color: #fff;
+}
+
+.location-search button {
+    background: #1b5e20;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-weight: 700;
+    min-height: 40px;
+    padding: 0.65rem 1rem;
+}
+
+.location-map {
+    background: #dbe7d8;
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    cursor: default;
+    height: 340px;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+}
+
+.location-map.is-choosing {
+    cursor: crosshair;
+}
+
+.location-map:active {
+    cursor: crosshair;
+}
+
+[data-theme='dark'] .location-map {
+    background: #253126;
+    border-color: #465246;
+}
+
+.location-map-grid {
+    position: absolute;
+}
+
+.location-map-grid img {
+    height: 256px;
+    position: absolute;
+    user-select: none;
+    width: 256px;
+}
+
+.location-zoom-indicator {
+    background: rgba(15, 23, 42, 0.82);
+    border-radius: 6px;
+    color: white;
+    font-size: 0.72rem;
+    font-weight: 700;
+    left: 0.75rem;
+    padding: 0.35rem 0.5rem;
+    position: absolute;
+    top: 0.75rem;
+    z-index: 2;
+}
+
+.location-marker {
+    background: #d32f2f;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    height: 18px;
+    left: 50%;
+    pointer-events: none;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 18px;
+    z-index: 2;
+}
+
+.location-marker::after {
+    background: #d32f2f;
+    bottom: -8px;
+    content: "";
+    height: 10px;
+    left: 50%;
+    position: absolute;
+    transform: translateX(-50%) rotate(45deg);
+    width: 10px;
+}
+
+.location-values {
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 1rem;
+}
+
+.location-values div {
+    background: #f7f9f7;
+    border: 1px solid #e0e6e0;
+    border-radius: 8px;
+    padding: 0.8rem;
+}
+
+[data-theme='dark'] .location-values div {
+    background: #252525;
+    border-color: #444;
+}
+
+.location-values label {
+    color: #666;
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    text-transform: uppercase;
+}
+
+[data-theme='dark'] .location-values label {
+    color: #aaa;
+}
+
+.location-values span {
+    color: #222;
+    display: block;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+[data-theme='dark'] .location-values span {
+    color: #fff;
+}
+
+.location-footer {
+    align-items: center;
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.location-message {
+    color: #2e7d32;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+[data-theme='dark'] .location-message {
+    color: #81c784;
+}
+
+@media (max-width: 700px) {
+    .profile-container {
+        padding: 1rem;
+    }
+
+    .location-header,
+    .location-footer {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .location-values {
+        grid-template-columns: 1fr;
+    }
+
+    .location-search {
+        grid-template-columns: 1fr;
+    }
+
+    .location-map {
+        height: 300px;
+    }
+}

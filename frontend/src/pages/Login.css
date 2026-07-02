@@ -1,0 +1,88 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f2f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+[data-theme='dark'] .login-container {
+  background-color: #1a1a1a;
+}
+
+.login-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+}
+
+[data-theme='dark'] .login-card {
+  background: #2d2d2d;
+  color: white;
+}
+
+.login-card h1 {
+  margin-bottom: 0.5rem;
+  color: #2e7d32;
+}
+
+[data-theme='dark'] .login-card h1 {
+  color: #66bb6a;
+}
+
+.login-card p {
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+[data-theme='dark'] .login-card p {
+  color: #aaa;
+}
+
+.google-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: white;
+  color: #757575;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.google-btn:hover {
+  background-color: #f7f7f7;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.google-btn img {
+  width: 18px;
+  height: 18px;
+  margin-right: 12px;
+}
+
+[data-theme='dark'] .google-btn {
+  background-color: #4285f4;
+  color: white;
+  border: none;
+}
+
+[data-theme='dark'] .google-btn:hover {
+  background-color: #357ae8;
+}
+
+[data-theme='dark'] .google-btn img {
+  background: white;
+  border-radius: 50%;
+  padding: 2px;
+}
